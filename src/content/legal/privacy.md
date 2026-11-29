@@ -24,7 +24,7 @@ When you fill out a contact form, request an estimate, or call us, we collect th
 
 The information you share is used for one purpose: helping you. That means calling or emailing you back to discuss your situation, scheduling an on-site estimate, coordinating the scope of work, and, when you authorize it, communicating with your insurance carrier on your behalf. If your claim involves documentation, photos, or moisture readings we've recorded at your property, that information may be included in reports submitted to your insurer only with your explicit sign-off.
 
-We do not use your contact details for marketing campaigns, and we do not sell, rent, or trade your personal information to third parties.
+We only contact you about your request or services you asked about, and we do not sell, rent, or trade your personal information to third parties.
 
 ## How We Share Information
 
@@ -197,6 +197,10 @@ Your number and opt-in information will never be sold or shared for third-party 
 ### Changes to Terms
 
 These terms may be updated from time to time. Continued use of the Messaging Services after any changes constitutes your agreement to those changes.
+
+## Mobile Information Sharing
+
+Mobile phone numbers and text message opt-in data are never shared with or sold to third parties or affiliates for marketing purposes. Text messaging originator opt-in data and consent will not be shared with any third parties.
 
 ## Contact Us About Privacy
 
