@@ -11,6 +11,7 @@
 import { getCollection } from "astro:content";
 import BaseLayout from "~/layouts/BaseLayout.astro";
 import { brand } from "~/lib/brand";
+import { googleNameOr } from "~/lib/siteName";
 import FactsLine from "~/components/ui/FactsLine.astro";
 
 export async function getStaticPaths() {
@@ -78,7 +79,7 @@ const officeSchema = {
   parentOrganization: {
     "@type": "Organization",
     "@id": `${brand.canonicalUrl}/#organization`,
-    name: brand.dbaName || brand.legalName || brand.displayName,
+    name: googleNameOr(brand.dbaName || brand.legalName || brand.displayName),
     url: brand.canonicalUrl,
   },
 };
