@@ -53,12 +53,12 @@ Typical costs for residential roofing work vary significantly based on roof size
 
 | Scenario | Typical range |
 |---|---|
-| Single-story home, asphalt shingles, good decking | $8,000 – $14,000 |
-| Two-story home, asphalt shingles, moderate complexity | $12,000 – $20,000 |
-| Significant decking replacement added | $1,500 – $4,000 additional |
-| Architectural or impact-resistant shingles | $14,000 – $24,000 |
-| Metal roofing, standing seam | $18,000 – $35,000+ |
-| Flat or low-slope membrane system | $6,000 – $15,000 |
+| Single-story home, asphalt shingles, good decking | $8,000 to $14,000 |
+| Two-story home, asphalt shingles, moderate complexity | $12,000 to $20,000 |
+| Significant decking replacement added | $1,500 to $4,000 additional |
+| Architectural or impact-resistant shingles | $14,000 to $24,000 |
+| Metal roofing, standing seam | $18,000 to $35,000+ |
+| Flat or low-slope membrane system | $6,000 to $15,000 |
 
 Every roof is different, and National Restoration Construction provides a written scope of work before any project begins. Homeowners insurance typically covers replacement when the loss is caused by a covered peril such as wind, hail, or storm damage; it does not cover replacement due to age or wear alone, though a thorough inspection report can support a claim when storm damage is present alongside existing wear.
 

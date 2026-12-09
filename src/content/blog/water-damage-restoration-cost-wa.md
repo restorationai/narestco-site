@@ -31,12 +31,12 @@ The table below reflects typical Washington market ranges based on loss scenario
 
 | Scenario | Typical Cost Range |
 |---|---|
-| Single room, clean water (Cat 1), caught within 24 hours | $1,200 – $3,500 |
-| Multi-room, clean or gray water (Cat 1–2), 1,000–2,000 sq ft affected | $3,500 – $8,000 |
-| Finished basement flood, gray water (Cat 2), drywall and flooring affected | $5,000 – $12,000 |
-| Sewage backup or Category 3 water, any room | $7,000 – $20,000+ |
-| Whole-house loss, pipe burst or major appliance failure | $12,000 – $35,000+ |
-| Crawl space water intrusion with mold present | $3,000 – $10,000 |
+| Single room, clean water (Cat 1), caught within 24 hours | $1,200 to $3,500 |
+| Multi-room, clean or gray water (Cat 1–2), 1,000–2,000 sq ft affected | $3,500 to $8,000 |
+| Finished basement flood, gray water (Cat 2), drywall and flooring affected | $5,000 to $12,000 |
+| Sewage backup or Category 3 water, any room | $7,000 to $20,000+ |
+| Whole-house loss, pipe burst or major appliance failure | $12,000 to $35,000+ |
+| Crawl space water intrusion with mold present | $3,000 to $10,000 |
 
 These ranges assume extraction, structural drying, and basic remediation. Reconstruction, replacing drywall, flooring, cabinetry, is billed separately and can add $5,000 to $30,000 depending on finishes.
 
