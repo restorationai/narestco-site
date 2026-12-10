@@ -1,8 +1,8 @@
 ---
 archetype: "service-landing"
-title: "Commercial Restoration in Federal Way | National Restoration Construction"
+title: "Commercial Restoration Contractor in Federal Way, Bellevue & Kent, WA | National Restoration Construction"
 h1: "Commercial Restoration in Federal Way"
-meta_description: "24/7 commercial restoration in Federal Way and surrounding areas. IICRC-certified, insurance billing accepted. Call (206) 883-0333."
+meta_description: "Commercial restoration contractor for offices, retail, warehouses and multi-tenant buildings in Federal Way, Bellevue, Kent and the Seattle area. Mitigation and rebuild under one company. Call (206) 883-0333."
 primary_keyword: "commercial restoration federal way"
 secondary_keywords: ["commercial water damage", "commercial fire damage", "business restoration", "office restoration", "retail restoration"]
 search_intent: "local_b2b"
@@ -58,3 +58,14 @@ Federal Way's flat-roofed retail and warehouse stock takes the brunt of the regi
 We work commercial losses throughout Federal Way and the surrounding South King County area, including Auburn, Kent, Des Moines, and Tacoma, where the building stock runs from older strip retail to newer warehouse and office construction.
 
 If a water, fire, or storm loss has your business closed or partially shut down, get a commercial restoration scope of work started so you know what's involved before repairs begin. Call (206) 883-0333 to walk through the loss with our team.
+
+## Commercial restoration in Bellevue, Kent and the Seattle area
+
+As a restoration contractor that handles both mitigation and the rebuild, we work on commercial property across King and Pierce County, and the building stock changes from city to city.
+
+- **[Bellevue](/service-areas/bellevue-wa/)**: office and retail space around Downtown Bellevue, Crossroads and Factoria, plus HOA-governed condo and townhome buildings where the association, the owners and the property manager all need the same documentation. Higher-elevation areas like Somerset see winter ice-dam roof leaks.
+- **[Kent](/service-areas/kent-wa/)**: the Kent Valley floor is dense with warehouses and industrial buildings, and the area has a Green River flooding history, so commercial water losses and large-loss work are common there.
+- **[Tacoma](/service-areas/tacoma-wa/)**: waterfront commercial property deals with salt-spray corrosion on top of whatever caused the loss.
+- **[Seattle](/service-areas/seattle-wa/)**: newer condo buildings in Capitol Hill and South Lake Union can see plumbing-stack failures that affect several units at once.
+
+For large or multi-unit losses, see [large loss response](/services/large-loss-response/); for belongings, inventory and files, see [contents restoration and storage](/services/contents-restoration-storage/).

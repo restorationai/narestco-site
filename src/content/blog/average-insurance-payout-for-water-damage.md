@@ -51,7 +51,7 @@ A professional water damage assessment should include thermal imaging to identif
 
 Without it, adjusters often approve a conservative scope, surface drying only, no wall cavity drying, no flooring replacement, and homeowners discover months later that the moisture that wasn't properly dried has become a mold problem. At that point, the original claim is closed, and the mold is now a separate coverage question.
 
-Photograph everything before any cleanup begins. Document the water source, the affected areas, the contents involved, and any visible damage to structural materials. If you've already called a restoration company, ask them to document their initial moisture readings before extraction begins, those readings are part of your claim file.
+Photograph everything before any cleanup begins. Document the water source, the affected areas, the contents involved, and any visible damage to structural materials. If you've already called a restoration company, ask them to document their initial moisture readings before extraction begins, those readings are part of your claim file. Wet furniture and belongings need their own record too, which is what [contents restoration and storage](/services/contents-restoration-storage/) provides. Local detail on how we handle water losses is on our [Seattle water damage restoration](/service-areas/seattle-wa/water-damage-restoration/) and [Tacoma water damage restoration](/service-areas/tacoma-wa/water-damage-restoration/) pages, and the [full list of our restoration services](/services/) covers the rest.
 
 ## Should You File a Claim for Every Water Damage Event?
 

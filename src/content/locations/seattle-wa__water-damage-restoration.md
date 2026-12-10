@@ -2,7 +2,7 @@
 archetype: "service-area-service"
 title: "24/7 Emergency Water Damage Restoration in Seattle, WA | National Restoration Construction"
 h1: "24/7 Emergency Water Damage Restoration in Seattle"
-meta_description: "24/7 emergency water damage restoration in Seattle, WA. IICRC-certified, insurance billing accepted. Call (206) 883-0333."
+meta_description: "Water damage restoration in Seattle, from Ballard and Queen Anne to Capitol Hill and West Seattle: extraction, structural drying and the rebuild, with documentation for your insurance claim. Call (206) 883-0333."
 primary_keyword: "water damage restoration seattle"
 secondary_keywords: ["water removal", "water extraction", "water cleanup", "structural drying", "water mitigation"]
 search_intent: "local_emergency"

@@ -2,7 +2,7 @@
 archetype: "service-area-service"
 title: "24/7 Emergency Water Damage Restoration in Tacoma, WA | National Restoration Construction"
 h1: "24/7 Emergency Water Damage Restoration in Tacoma"
-meta_description: "24/7 emergency water damage restoration in Tacoma, WA. IICRC-certified, insurance billing accepted. Call (206) 883-0333."
+meta_description: "Water damage restoration in Tacoma, from North Tacoma and the Stadium District to Proctor, Hilltop and South Hill: extraction, structural drying and repairs, with claim documentation. Call (206) 883-0333."
 primary_keyword: "water damage restoration tacoma"
 secondary_keywords: ["water removal", "water extraction", "water cleanup", "structural drying", "water mitigation"]
 search_intent: "local_emergency"

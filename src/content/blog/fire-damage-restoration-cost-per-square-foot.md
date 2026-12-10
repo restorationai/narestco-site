@@ -69,9 +69,9 @@ Key coverage points to confirm with your adjuster:
 
 - **ALE (Additional Living Expenses):** Covers hotel and meals while your home is uninhabitable. Confirm the daily limit and total cap.
 - **Code upgrade coverage:** If reconstruction requires bringing electrical or plumbing up to current code, standard policies often don't cover the upgrade cost. An "ordinance or law" endorsement covers this gap, worth checking if your home is more than 20 years old.
-- **Contents replacement cost vs. actual cash value:** Replacement cost pays what it costs to buy new. Actual cash value deducts depreciation. The difference on a full contents loss can be tens of thousands of dollars.
+- **Contents replacement cost vs. actual cash value:** Replacement cost pays what it costs to buy new. Actual cash value deducts depreciation. The difference on a full contents loss can be tens of thousands of dollars. An itemized, photographed inventory made before anything is moved is what supports that part of the claim; see how [contents restoration and storage](/services/contents-restoration-storage/) works.
 
-For a deeper look at total fire damage costs beyond the per-square-foot breakdown, see our [fire damage restoration cost guide](/blog/fire-damage-restoration-cost/).
+For a deeper look at total fire damage costs beyond the per-square-foot breakdown, see our [fire damage restoration cost guide](/blog/fire-damage-restoration-cost/). For fires in offices, retail or multi-tenant buildings, see [commercial restoration](/services/commercial-restoration/), and for everything else we handle, our [full list of restoration services](/services/).
 
 If you need a written scope and per-square-foot estimate for your specific loss, National Restoration Construction's fire damage team can assess the damage and provide documentation your adjuster can work from directly. [Request a fire damage estimate](/contact/) or call (206) 883-0333.
 

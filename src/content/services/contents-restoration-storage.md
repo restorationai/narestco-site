@@ -1,8 +1,8 @@
 ---
 archetype: "service-landing"
-title: "Contents Restoration & Storage in Federal Way | National Restoration Construction"
+title: "Contents Cleaning & Restoration in Kirkland, Bellevue, Kent & Federal Way | National Restoration Construction"
 h1: "Contents Restoration & Storage in Federal Way"
-meta_description: "24/7 contents restoration & storage in Federal Way and surrounding areas. IICRC-certified, insurance billing accepted. Call (206) 883-0333."
+meta_description: "Contents cleaning, pack-out and storage after water, fire or smoke damage in Kirkland, Bellevue, Kent, Federal Way and nearby. Itemized inventory for your claim. Call (206) 883-0333."
 primary_keyword: "contents restoration & storage federal way"
 secondary_keywords: []
 search_intent: "local_specialty"
@@ -56,3 +56,13 @@ Federal Way's wet, mild winters mean contents pulled from a flooded crawlspace o
 Based in Federal Way, National Restoration Construction handles contents restoration and storage throughout Federal Way and nearby communities including Tacoma, Auburn, Kent, Des Moines, and the surrounding South Sound area.
 
 If water or fire has reached your belongings, the window to save them is shorter than it feels. Schedule a contents inventory and pack-out assessment with National Restoration Construction at (206) 883-0333 before more items become total losses.
+
+## Contents cleaning in Kirkland, Bellevue and Kent
+
+The same inventory, pack-out and cleaning process runs across our whole service area, and a few local patterns shape how it plays out.
+
+- **[Kirkland](/service-areas/kirkland-wa/)** (Juanita, Totem Lake, Houghton, Finn Hill): older lake-front homes on the east shore of Lake Washington have moisture-control issues at the waterline, so a contents job often starts with a basement or lower level where furniture and stored boxes have been sitting in damp air. Newer condo and townhome buildings usually involve an HOA, which means coordinating pack-out timing and access with the association as well as the owner.
+- **[Bellevue](/service-areas/bellevue-wa/)** (Downtown Bellevue, Crossroads, Factoria, Somerset, Lake Hills): in higher-elevation neighborhoods like Somerset, winter ice dams can push water through a roof and into upstairs rooms, so ceiling-level water and wet contents on upper floors are a common starting point. In HOA-managed buildings, the association may require documentation before work is signed off.
+- **[Kent](/service-areas/kent-wa/)** (East Hill, West Hill, Kent Valley, Lake Meridian): the Kent Valley floor has a Green River flooding history and a heavy concentration of warehouses and commercial space, so contents work there ranges from a family's ground-floor furniture to a business's stored inventory and records.
+
+Wherever the loss is, the inventory comes first: every item is photographed and logged before it moves, so your adjuster sees exactly what left the property and in what condition. Related services: [water damage restoration](/services/water-damage-restoration/), [smoke damage restoration](/services/smoke-damage-restoration/) and [commercial restoration](/services/commercial-restoration/).
