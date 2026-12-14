@@ -84,14 +84,14 @@ export const brand = {
   // GBP rating fields — synced from the live Google Business Profile by
   // scripts/sync_brand_reviews.py; never hand-edited (real ratings only).
   gbpRatingValue: "5.0",
-  gbpReviewCount: "73",
+  gbpReviewCount: "77",
   gbpReviews: [
+    { author: "Robin", rating: 5, text: "Customer service was excellent responsiveness was outstanding pleasure to work with", when: "December 2026" },
+    { author: "Melissa", rating: 5, text: "Miguel was absolutely wonderful. Very knowledgeable and excellent customer service!! Highly recommend this company!!", when: "December 2026" },
+    { author: "Federal", rating: 5, text: "Jose and his team, are hands down first class. I’m a hard guy to please and I’m unapologetic about the standards. They are true professional, show up on time and do what they promise. Their whole team is top notch and I would recommend Jose and his team to anyone in need. I can assure you won’t be…", when: "December 2026" },
     { author: "Aaron", rating: 5, text: "Miguel did an outstanding job! He was professional, thorough, and knowledgeable throughout the entire process and answered any questions I had seamlessly. He handled the mold cleaning, inspection, remediation, mitigation, and water cleanup and repairs with great care and attention to detail. Highly…", when: "December 2026" },
     { author: "Tt", rating: 5, text: "Miguel did a great job with my mitigation process from the leaky roof. Highly recommend this company for restoration issues in your homes.", when: "November 2026" },
     { author: "Lidis", rating: 5, text: "Jose, and his crew arrive to our place after a nightmare car hit our home they assist our project from tarp to final final repairs into our house. Cannot thanks enough easy and quick process. Highly recommended", when: "November 2026" },
-    { author: "Linda", rating: 5, text: "Great services they take care my washer leak flood after a delivery installation polite profesional and ontime", when: "November 2026" },
-    { author: "Justin", rating: 5, text: "Miguel was very kind and helpful. Thanks!", when: "November 2026" },
-    { author: "Yamin", rating: 5, text: "Miguel and Jose are exceptionally professional and patient. The most valuable part of working with them is that they don’t overscope the work. After getting a few quotes, I ultimately chose them, and I'm glad I did.", when: "November 2026" },
   ] as { author: string; rating: number; text: string; when: string }[],
   tagline: "24/7 restoration services in Federal Way, WA.",
   ctaLabel: "24/7 Emergency Line",
