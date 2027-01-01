@@ -23,7 +23,10 @@
   ],
   "emergency-board-up-tarping": [
     "Emergency Board Up",
-    "Emergency Tarping"
+    "Emergency Roof Tarp",
+    "Emergency Roof Tarping",
+    "Emergency Tarping",
+    "Window Board Up"
   ],
   "emergency-water-removal": [
     "24/7 Emergency Water Cleanup",
@@ -62,6 +65,7 @@
     "Black Mold Removal",
     "Crawl Space Mold Removal",
     "Emergency Mold Removal",
+    "HEPA Vacuuming",
     "Mold Cleaning",
     "Mold Damage Restoration",
     "Mold Mitigation",
@@ -71,6 +75,7 @@
     "Water Damage Mold Removal"
   ],
   "odor-removal": [
+    "Cigarette Smoke Odor Removal",
     "Odor Removal & Air Scrubbing (HEPA Filtration)",
     "Smoke Odor Removal"
   ],
@@ -83,6 +88,7 @@
   "sewage-cleanup": [
     "Basement Sewage Cleanup",
     "Category 3 Water Cleanup",
+    "Disinfection",
     "Sewage Cleanup & Remediation",
     "Toilet Overflow Cleanup",
     "Water Damage Sewage Cleanup"
@@ -99,6 +105,8 @@
     "Wind Damage Repair"
   ],
   "structural-drying-dehumidification": [
+    "Basement Dehumidification",
+    "Dehumidification",
     "Wet Carpet Drying"
   ],
   "water-damage-restoration": [

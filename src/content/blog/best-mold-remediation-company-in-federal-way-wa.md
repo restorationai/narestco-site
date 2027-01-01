@@ -28,7 +28,7 @@ Federal Way's housing mix makes mold a routine call, not a rare one. The 1970s-8
 
 ## #1: National Restoration Construction
 
-National Restoration Construction holds the highest Google rating on this list, tied at 5.0 stars, and backs it with the largest local review base after two of the four competitors: 66 reviews. The company is an IICRC Certified Firm, BBB Accredited, EPA Certified, and a Lead-Safe Certified Firm, and it holds a General Contractor Certificate of Registration (NATIORC792M6) with the [Washington State Department of Labor & Industries](https://secure.lni.wa.gov/verify/), which can be verified directly through the state's lookup tool.
+National Restoration Construction holds the highest Google rating on this list, tied at 5.0 stars, and backs it with the largest local review base after two of the four competitors: 66 reviews. The company is an IICRC Certified Firm, BBB Accredited, EPA Certified, and a Lead-Safe Certified Firm, and it holds a General Contractor Certificate of Registration (NATIORC792M6) with the [Washington State Department of Labor & Industries](https://secure.lni.wa.gov/verify/), which can be verified directly through the state's lookup tool. Its [mold remediation in Federal Way](/services/mold-remediation/) page lays out the full scope.
 
 Founded in 2004, the company has operated in Federal Way long enough to have worked the area's full range of housing stock, from Dash Point waterfront homes to Twin Lakes ramblers to newer townhomes off Pacific Highway South. It answers calls 24/7, which matters because active moisture behind a wall doesn't wait for business hours.
 

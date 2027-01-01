@@ -86,12 +86,12 @@ export const brand = {
   gbpRatingValue: "5.0",
   gbpReviewCount: "79",
   gbpReviews: [
+    { author: "Ty", rating: 5, text: "These guys are absolutely amazing. Miguel was professional, courteous and was always on top of things. I would recommend them to anyone", when: "December 2026" },
     { author: "Salisu", rating: 5, text: "Miguel did a wonderful job in my house. His customer service is fantastic.", when: "December 2026" },
     { author: "Robin", rating: 5, text: "Customer service was excellent responsiveness was outstanding pleasure to work with", when: "December 2026" },
     { author: "Melissa", rating: 5, text: "Miguel was absolutely wonderful. Very knowledgeable and excellent customer service!! Highly recommend this company!!", when: "December 2026" },
     { author: "Federal", rating: 5, text: "Jose and his team, are hands down first class. I’m a hard guy to please and I’m unapologetic about the standards. They are true professional, show up on time and do what they promise. Their whole team is top notch and I would recommend Jose and his team to anyone in need. I can assure you won’t be…", when: "December 2026" },
     { author: "Aaron", rating: 5, text: "Miguel did an outstanding job! He was professional, thorough, and knowledgeable throughout the entire process and answered any questions I had seamlessly. He handled the mold cleaning, inspection, remediation, mitigation, and water cleanup and repairs with great care and attention to detail. Highly…", when: "December 2026" },
-    { author: "Tt", rating: 5, text: "Miguel did a great job with my mitigation process from the leaky roof. Highly recommend this company for restoration issues in your homes.", when: "November 2026" },
   ] as { author: string; rating: number; text: string; when: string }[],
   tagline: "24/7 restoration services in Federal Way, WA.",
   ctaLabel: "24/7 Emergency Line",
