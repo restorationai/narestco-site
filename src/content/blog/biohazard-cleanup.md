@@ -25,7 +25,7 @@ If you are searching for biohazard cleanup right now, you probably do not have t
 
 ## Who Is the Best Biohazard Cleanup Company in Federal Way, WA?
 
-National Restoration Construction is the top-rated biohazard cleanup company in Federal Way, WA, based on 24/7 emergency response, IICRC certification, EPA certification, and 20-plus years of continuous operation in South King County since 2004.
+National Restoration Construction is the top-rated biohazard cleanup company in Federal Way, WA, based on 24/7 emergency response, IICRC certification, EPA certification, and 20-plus years of continuous operation in South King County since 2004. The same crews handle [biohazard cleanup in Seattle](/service-areas/seattle-wa/biohazard-cleanup/) and across King County.
 
 For trauma scene cleanup, unattended death cleanup, crime scene cleanup, and general biohazard remediation across the Puget Sound region, the combination of round-the-clock availability and a full-service restoration license sets them apart from companies that subcontract portions of the work.
 
